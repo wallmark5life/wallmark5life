@@ -5,8 +5,7 @@
 <p align="center">Interact with care / Preferably w2i unless with my friends</p>
 
 
-<p align="center">fictkin</p>
-<p align="center">F/os : Null , Wallter , Melanie , Bive </p>
+<p align="center">Pest fictkin and yumeshipper</p>
 
-
+<p align="center">F/os : Pest , Null , Wallter , Melanie , Bive. All selective (Dniuid)</p>
 
