@@ -1,18 +1,1 @@
-" Hey Jim . "
-
-
- I am Taro/Shirun. I go by any pronouns BUT she/her. I am also a Boygirl and Pansexual. I like to write, draw, and hang out with oomfs! ^v^ Regretevator fans or Mark fans pslplspleassee interact!
-
-C+H , INT is encouraged! I don't mind it^^
-
-I don't roleplay since I suck at it
-
-Mannequin Mark And Folly fictkin (Mark and Folly yumeshippers please interact with caution. Thanks) 
-
-Wallter yumeshipper (dniuid)
-
-Proshippers & Darkshippers heavy dni + Wallter / Mark haters. I don't play w them
-
-Wallmark monoshipper. (Rarepairs iwec)
-
-Yeah that's all i think. Thank you!
+<img width="736" height="414" alt="0b6fe035dcb0e4b90d25a03ef8cc3111" src="https://github.com/user-attachments/assets/7942b653-40ac-4023-9df4-cdc58efffcdc" />
